@@ -1,5 +1,7 @@
 # Gridfinity & IKEA Skadis Parametric Calculator + STL Gauge CLI (MIT)
 
+![IKEA Skadis x Gridfinity 15-Part Workbench Kit](https://sarkstein-afk.github.io/xuanchuang-3d-studio/assets/sku06_hero.jpg)
+
 Zero-dependency Python 3 CLI for computing exact **Gridfinity** (`42mm` pitch / `7mm U` height / magnet coordinates) and **IKEA Skadis** (`40×20mm` staggered pitch / `4.6mm` sideways T-lock cleat clearances) dimensions — plus exporting watertight binary `.STL` fit-check blocks with no CAD software installed.
 
 ## Quick Start
